@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="ess.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Weather App</h1>
+
+    <!-- Search Section -->
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Enter city name">
+      <button id="search-btn">Search</button>
+    </div>
+
+    <!-- Error Message -->
+    <div id="error" class="error-message hidden"></div>
+
+    <!-- Loading -->
+    <div id="loading" class="hidden">Loading...</div>
+
+    <!-- Weather Display -->
+    <div id="weather-display" class="hidden">
+
+      <h2 id="city-name"></h2>
+
+      <div class="temperature">
+        <span id="temperature"></span>°C
+      </div>
+
+      <img id="weather-icon" src="" alt="Weather icon">
+
+      <p id="description"></p>
+
+      <!-- Details Grid -->
+      <div class="details">
+        <div>Feels Like: <span id="feels-like"></span>°C</div>
+        <div>Humidity: <span id="humidity"></span>%</div>
+        <div>Wind: <span id="wind"></span> m/s</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="ess.js"></script>
+
+</body>
+</html>
